@@ -1,0 +1,22 @@
+# Paint Program
+
+## Deutsch
+### Installation und Programmstart
+- Laden Sie sich die neuste [BlueJ](http://bluej.org/)-Version herunter und installieren Sie diese.
+- Laden Sie sich die [basis-Bibliothek](http://www.brd.nrw.de/lerntreffs/informatik/pages/material/sek2/einfuehrungen/basisbibliothek/basisDownloads/basisUTF8151112.jar) der Bezirksregierung Düsseldorf herunter und fügen Sie diese über Einstellungen > Bibliotheken in BlueJ ein.
+- Öffnen Sie den Ordner Interface des Programms in BlueJ
+- Starten Sie das Programm über Rechtsklick auf Manager > main(String[] args) > OK
+### Zeichnen
+- Unter "Werkzeugauswahl" finden Sie unterschiedliche Werkzeuge, die Sie mit den Buttons "<" und ">" auswählen können.
+- Im Fenster "Zeichnen" können Sie mit den Werkzeugen zeichnen. Die Maus bewegt sich dabei gleichzeitig als Schildkröte auf dem Fenster "Resultat". Hier erscheint ihre Zeichnung auf einem Verschiebbaren Rechteck.
+### Werkzeuge
+#### Pinsel
+- Halten Sie die Maus gedrückt und Zeichnen sie frei mit Ihrer Hand.
+#### Linien
+- Halten Sie die Maus gedrückt und lassen Sie los, um eine Linie zu erzeugen.
+#### Text (in Entwicklung)
+#### Kreis (in Entwicklung)
+#### Rechteck (in Entwicklung)
+#### eigene Formen (in Entwicklung)
+#### Linienkreis
+- Halten Sie die Maus gedrückt und ein Kreis bestehend aus vielen Linien entsteht, wenn Sie die Maus kreisförmig um Ihren Ausgangspunkt bewegen
