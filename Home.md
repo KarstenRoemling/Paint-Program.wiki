@@ -15,8 +15,10 @@
 #### Linien
 - Halten Sie die Maus gedrückt und lassen Sie los, um eine Linie zu erzeugen.
 #### Text (in Entwicklung)
-#### Kreis (in Entwicklung)
-#### Rechteck (in Entwicklung)
-#### eigene Formen (in Entwicklung)
-#### Linienkreis
+#### Kreis
+- Erzeugt einen Kreis. Maus gedrückt halten und ziehen, um den Radius zu bestimmen.
+#### Rechteck
+- Erzeugt ein Rechteck anhand einer von Ihnen gezogenen Diagonale.
+#### Vieleck (in Entwicklung)
+#### Linienkreis (zugegeben ein sehr schräges Tool)
 - Halten Sie die Maus gedrückt und ein Kreis bestehend aus vielen Linien entsteht, wenn Sie die Maus kreisförmig um Ihren Ausgangspunkt bewegen
