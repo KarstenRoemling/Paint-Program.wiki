@@ -1,6 +1,6 @@
-# Paint Program
+# Malprogramm
 
-## Deutsch
+## Deutsches Benutzerhandbuch
 ### Installation und Programmstart
 - Laden Sie sich die neuste [BlueJ](http://bluej.org/)-Version herunter und installieren Sie diese.
 - Laden Sie sich die [basis-Bibliothek](http://www.brd.nrw.de/lerntreffs/informatik/pages/material/sek2/einfuehrungen/basisbibliothek/basisDownloads/basisUTF8151112.jar) der Bezirksregierung Düsseldorf herunter und fügen Sie diese über Einstellungen > Bibliotheken in BlueJ ein.
