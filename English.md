@@ -7,6 +7,7 @@
 - Download the library [basis](http://www.brd.nrw.de/lerntreffs/informatik/pages/material/sek2/einfuehrungen/basisbibliothek/basisDownloads/basisUTF8151112.jar) of the Bezirksregierung Düsseldorf and add it to BlueJ by clicking on "Tools" > "Preferences" > "Libraries" and selecting the JAR-file.
 - Open the directory "Interface" in BlueJ
 - Start the program by right-clicking on "Manager" > "main(String[] args)" > "OK".
+- Depending on the power of your computer, loading all the components of the program can take a while. Please be patient.
 - If you like beautiful design, download the font [Dosis](https://fonts.google.com/specimen/Dosis) and install it on your computer. After restarting the program, this font will be used.
 
 ***
