@@ -1,4 +1,4 @@
-# Paint-Program
+# Paint Program
 
 Please select a language:
 
