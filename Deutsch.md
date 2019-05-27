@@ -1,3 +1,4 @@
+[Wiki](https://github.com/KarstenRoemling/Paint-Program/wiki/Home)/[Deutsch](https://github.com/KarstenRoemling/Paint-Program/wiki/Deutsch)
 # Malprogramm
 
 ## Deutsches Benutzerhandbuch
