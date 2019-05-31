@@ -41,7 +41,7 @@
 ***
 
 ### Bild laden
-- Im Einstellungsfenster finden Sie oben zwei Eingabefelder. Links ist der Pfad (relativ oder absolut möglich), und rechts der Dateiname. Das Bild wird geladen, wenn Sie auf "Bild laden" klicken (Nur .png wird unterstützt). Wenn der eingegebene Dateipfad oder die Datei nicht im png-Format existiert, erscheint eine Warnmeldung.
+- Im Einstellungsfenster finden Sie oben zwei Eingabefelder. Links ist der Pfad (relativ oder absolut möglich), und rechts der Dateiname. Das Bild wird geladen, wenn Sie auf "Bild laden" klicken (Nur .png wird unterstützt). Wenn der eingegebene Dateipfad oder die Datei nicht im png-Format existiert oder ein anderer Fehler auftritt, erscheint eine Warnmeldung.
 
 ***
 
