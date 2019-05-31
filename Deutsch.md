@@ -14,13 +14,14 @@
 
 ### Zeichnen
 - Unter "Werkzeugauswahl" finden Sie unterschiedliche Werkzeuge, die Sie mit den Buttons "<" und ">" auswählen können.
-- Im Fenster "Zeichnen" können Sie mit den Werkzeugen zeichnen. Die Maus bewegt sich dabei gleichzeitig als Schildkröte auf dem Fenster "Resultat". Hier erscheint ihre Zeichnung auf einem Verschiebbaren Rechteck.
+- Im Fenster "Zeichnen" können Sie mit den Werkzeugen zeichnen.
+- Wenn Sie rechts auf das Bild klicken, können Sie es verschieben.
 
 ***
 
 ### Werkzeuge
 #### Pinsel
-- Halten Sie die Maus gedrückt und Zeichnen sie frei mit Ihrer Hand.
+- Halten Sie die Maus gedrückt und zeichnen sie frei mit Ihrer Hand.
 #### Linien
 - Halten Sie die Maus gedrückt und lassen Sie los, um eine Linie zu erzeugen.
 #### Text (in Entwicklung)
@@ -36,6 +37,11 @@
 
 ### Speichern
 - Im Einstellungsfenster finden Sie oben zwei Eingabefelder. Links ist der Pfad (relativ oder absolut möglich), und rechts der Dateiname. Das Bild wird als PNG gespeichert, wenn Sie auf "Bild speichern" klicken. Es erscheint ein Fenster, das Sie über den Erfolg des Speichervorgangs aufklärt.
+
+***
+
+### Bild laden
+- Im Einstellungsfenster finden Sie oben zwei Eingabefelder. Links ist der Pfad (relativ oder absolut möglich), und rechts der Dateiname. Das Bild wird geladen, wenn Sie auf "Bild laden" klicken (Nur .png wird unterstützt). Wenn der eingegebene Dateipfad oder die Datei nicht im png-Format existiert, erscheint eine Warnmeldung.
 
 ***
 
