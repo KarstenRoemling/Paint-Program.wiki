@@ -15,7 +15,7 @@
 ### Zeichnen
 - Unter "Werkzeugauswahl" finden Sie unterschiedliche Werkzeuge, die Sie mit den Buttons "<" und ">" auswählen können.
 - Im Fenster "Zeichnen" können Sie mit den Werkzeugen zeichnen.
-- Wenn Sie rechts auf das Bild klicken, können Sie es verschieben.
+- Wenn Sie mit der rechten Maustaste auf das Bild klicken, können Sie es verschieben. Mit einem erneuten Rechtsklick können Sie sich wieder dem Zeichnen mithilfe der Werkzeuge widmen.
 
 ***
 
