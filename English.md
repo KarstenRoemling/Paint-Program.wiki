@@ -14,7 +14,8 @@
 
 ### Painting
 - Under "Werkzeugauswahl" we have prepared different tools for you. The buttons "<" and ">" help you to navigate and select the tool you currently want to use.
-- In the window called "Zeichnen", you can paint. The pencil in the "Result" window is moving simultaneously with the mouse on this window.
+- You can paint in the window called "Zeichnen".
+- If you want to move the image, just right-click on it and move your mouse. Right-click again to stop moving.
 
 ***
 
@@ -36,6 +37,11 @@
 
 ### Save your wonderful painting
 - In the "Werkzeuge und Einstellungen" window, you will find two input fields. The left one defines the path of your image (can be either relative or absolute), and the right one is the file name. By clicking on "Bild speichern", the image will be saved under the inputted path as a PNG file (by default). Additionally, you will be informed, whether the image could be saved succesfully.
+
+***
+
+### Load an image
+- In the "Werkzeuge und Einstellungen" window, you will find two input fields. The left one defines the path of your image (can be either relative or absolute), and the right one is the file name. By clicking on "Bild laden", you load the image from the inputted file path (currently, only ".png" endings are accepted due to technical reasons). If the file path or the file ending is not existing or other problems occure while loading the file, we will inform you in an info box.
 
 ***
 
