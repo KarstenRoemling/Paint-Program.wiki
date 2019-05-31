@@ -4,7 +4,7 @@
 ## English Wiki
 ### Installation and Start-Up
 - Download the latest version of [BlueJ](http://bluej.org/) and install it on your computer.
-- Download the library [basis](http://www.brd.nrw.de/lerntreffs/informatik/pages/material/sek2/einfuehrungen/basisbibliothek/basisDownloads/basisUTF8151112.jar) of the Bezirksregierung Düsseldorf and add it to BlueJ by clicking on "Tools" > "Preferences" > "Libraries" and selecting the JAR-file.
+- Download the [basis](http://www.brd.nrw.de/lerntreffs/informatik/pages/material/sek2/einfuehrungen/basisbibliothek/basisDownloads/basisUTF8151112.jar) library of the Bezirksregierung Düsseldorf and add it to BlueJ by clicking on "Tools" > "Preferences" > "Libraries" and selecting the JAR-file.
 - Open the directory "Interface" in BlueJ
 - Start the program by right-clicking on "Manager" > "main(String[] args)" > "OK".
 - Depending on the power of your computer, loading all the components of the program can take a while. Please be patient.
