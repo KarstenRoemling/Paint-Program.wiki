@@ -29,9 +29,28 @@
 - Erzeugt einen Kreis. Maus gedrückt halten und ziehen, um den Radius zu bestimmen.
 #### Rechteck
 - Erzeugt ein Rechteck anhand einer von Ihnen gezogenen Diagonale.
-#### Vieleck (in Entwicklung)
+#### Vieleck
+- Klicken Sie mit dem Kreuz, um ein Vieleck von Punkt zu Punkt zu erstellen. Schließen Sie das Vieleck mit "z", brechen Sie das Erstellen des Vierecks mit "c" ab.
 #### Linienkreis (zugegeben ein sehr schräges Tool)
-- Halten Sie die Maus gedrückt und ein Kreis bestehend aus vielen Linien entsteht, wenn Sie die Maus kreisförmig um Ihren Ausgangspunkt bewegen
+- Halten Sie die Maus gedrückt und ein Kreis bestehend aus vielen Linien entsteht, wenn Sie die Maus kreisförmig um Ihren Ausgangspunkt bewegen.
+#### Radierer
+- Drücken Sie und bewegen Sie die Maus über die zu löschenden Bereiche, um in der aktuellen Hintergrundfarbe zu radieren.
+
+***
+
+### Werkzeugeinstellungen
+
+#### Farbe
+- Mit den drei Eingabefeldern können Sie RGB-Werte zwischen 0 und 255 eingeben. Die Farbe erscheint im abgerundeten Demonstrationskasten.
+#### Hintergrundfarbe
+- Setzen Sie die aktuelle Farbe als die Hintergrundfarbe, um das Bild in dieser Farbe zu färben.
+#### Stiftdicke
+- Geben Sie die Stiftdicke in das Eingabefeld ein. Rechts neben dem Eingabefeld befindet sich ein Beispiel für einen Stift, dessen Größe sich mit Ihren Eingaben verändert.
+
+***
+
+### Rückgängig machen
+- Mit den Schaltflächen "UNDO" (für "Rückgängig") und "REDO" (für "Wiederholen"), können Sie durch den Verlauf navigieren und so Ihr Bild auf einen früheren Stand zurücksetzen.
 
 ***
 
